@@ -29,3 +29,5 @@ def test_multiply():
    # could check squaring
 
    # could check multiplying by 1
+def test_subtract():
+    assert subtract(5, 3) == 2
